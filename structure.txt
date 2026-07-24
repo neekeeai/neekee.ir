@@ -1,0 +1,21 @@
+neekee-ai-website
+
+│
+├── index.html                  ⭐ Homepage
+├── ai-automation.html          AI Automation
+├── ai-video-animation.html     AI Video & Animation
+├── digital-marketing.html      Digital Marketing
+├── contact.html                Contact
+│
+├── css
+│    └── style.css              ⭐ Main design
+│
+├── js
+│    └── main.js
+│
+└── images
+     ├── logo.png
+     ├── hero-ai.jpg
+     ├── project1.jpg
+     ├── project2.jpg
+     └── project3.jpg
