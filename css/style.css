@@ -3,10 +3,6 @@
    NEEKEE AI - PREMIUM AI WEBSITE STYLE
    ===================================== */
 
-
-/* ---------- GLOBAL ---------- */
-
-
 *{
     margin:0;
     padding:0;
@@ -72,9 +68,10 @@ header{
     z-index:1000;
 
     background:
-    rgba(5,5,5,0.85);
-
-    backdrop-filter:blur(15px);
+    rgba(5,5,5,0.70);
+    box-shadow: 0 5px 25px
+    rgba(0,229,255,.15);
+    backdrop-filter:blur(20px);
 
     border-bottom:
     1px solid rgba(255,255,255,0.08);
@@ -194,9 +191,7 @@ nav{
 
 /* ---------- HERO ---------- */
 
-
 .hero{
-
 
     min-height:90vh;
     width:90%;
@@ -207,102 +202,68 @@ nav{
     align-items:center;
 }
 
-
-
 .hero-content{
     max-width:750px;
 }
 
-
-
-
 .hero h1{
 
-    font-size:70px;
+    font-size:60px;
     line-height:0.75;
     font-weight:900;
     color:#ffd700;
 }
 
 .hero h1 span{
-    font-size:57px;
-    line-height:1.00;
+    font-size:60px;
+    line-height:1;
     font-weight:700;
     color:#ff8c00;
 }
 
 
-
-
-
 .hero p{
-
-
     margin-top:30px;
-
-
     font-size:21px;
-
-
     color:#cccccc;
-
-
     max-width:650px;
-
-
 }
-
-
-
-
 
 
 /* BUTTONS */
 
 
 .hero-buttons{
-
     margin-top:45px;
-
 }
-
-
 
 .primary-btn,
 .secondary-btn{
 
     display:block;
-
     width:max-content;
-
     margin:30px auto;
-
     padding:15px 35px;
-
     border-radius:40px;
-
     font-weight:700;
-
     transition:.3s;
 
 }
 
-
 .primary-btn{
-
     background:#00e5ff;
-
+    box-shadow: 0 0 20px
+    rgba(0,229,255,.5);
     color:#000;
-
 }
 
 
 .primary-btn:hover{
-
     background:#ffd700;
-
+    transform: translatey(-4px);
+    box-shadow: 0 0 35px
+    rgba(255,215,0,.8);
     color:black;
-
 }
 
 
@@ -327,106 +288,9 @@ nav{
 
 }
 
-
-
-
-
-
-/* ---------- AI ORB ---------- */
-
-
-.ai-orb{
-
-
-    width:300px;
-
-    height:300px;
-
-
-    border-radius:50%;
-
-
-    border:
-
-    3px solid #00e5ff;
-
-
-    display:flex;
-
-
-    justify-content:center;
-
-
-    align-items:center;
-
-
-
-    box-shadow:
-
-
-    0 0 40px #00e5ff,
-
-
-    inset 0 0 50px rgba(255,215,0,.3);
-
-
-
-    animation:
-
-    floating 5s infinite ease-in-out;
-
-
-}
-
-
-
-
-.ai-orb div{
-
-
-    font-size:100px;
-
-    font-weight:900;
-
-
-    color:#ffd700;
-
-
-}
-
-
-
-@keyframes floating{
-
-
-    0%{
-        transform:translateY(0);
-    }
-
-
-    50%{
-        transform:translateY(-25px);
-    }
-
-
-    100%{
-        transform:translateY(0);
-    }
-
-
-}
-
-
-
-
-
-
-
 /* ---------- SECTIONS ---------- */
 
-
 .section{
-
 
     width:90%;
 
@@ -434,9 +298,7 @@ nav{
 
     margin:auto;
 
-
     padding:100px 0;
-
 
     text-align:center;
 
@@ -519,17 +381,11 @@ nav{
 .card:hover{
 
 
-    transform:translateY(-15px);
-
-
+    transform:translateY(-15px)
+    scale(1.05);
+    box-shadow:0 0 35px
+    rgba(0,229,255,.4);
     border-color:#00e5ff;
-
-
-    box-shadow:
-
-    0 0 30px rgba(0,229,255,.25);
-
-
 }
 
 
@@ -795,29 +651,17 @@ nav{
 
 
 .hero h1{
-
-
     font-size:45px;
-
-
+    text-shadow: 
+    0 0 15px rgba(255,215,0,.4),
+    0 0 35px rgba(255,140,0,.25);
 }
-
 
 
 .hero p{
 
 
     font-size:18px;
-
-
-}
-
-
-
-.ai-orb{
-
-
-    margin-top:60px;
 
 
 }
@@ -955,15 +799,10 @@ nav{
 
 
     width:100%;
-
-
     background:#111;
 
-
     border:
-
     1px solid #333;
-
 
     color:white;
 
@@ -1005,11 +844,6 @@ nav{
 
 
 }
-
-
-
-
-
 
 @media(max-width:800px){
 
@@ -1102,4 +936,107 @@ nav{
 .card p {
     color: white;
     line-height: 1.6;
+}
+@keyframes pulse{
+
+0%{
+box-shadow:
+0 0 20px #00e5ff,
+0 0 40px #00e5ff;
+}
+
+50%{
+box-shadow:
+0 0 40px #00e5ff,
+0 0 80px #ffd700;
+}
+
+100%{
+box-shadow:
+0 0 20px #00e5ff,
+0 0 40px #00e5ff;
+}
+}
+
+
+
+/* ==========================
+   Logo
+========================== */
+
+
+.logo-container {    width:400px;    position:relative;    cursor:pointer;}
+
+.neekee-logo {
+    width:100%;
+    transition:0.5s ease;
+    filter:    drop-shadow(0 0 0px #008cff);
+}
+
+
+/* وقتی موس روی لوگو می‌رود */
+.logo-container:hover .neekee-logo {
+
+    transform:scale(1.05);
+
+    filter:
+    drop-shadow(0 0 10px #00ffff)    drop-shadow(0 0 25px #0088ff)    drop-shadow(0 0 50px #0066ff);
+
+}
+
+
+/* شعله انرژی دور لوگو */
+
+.energy-fire {
+
+    position:absolute;
+
+    inset:-20px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+    circle,
+    transparent 45%,
+    rgba(0,200,255,0.5),
+    transparent 70%
+    );
+    opacity:0;
+    filter:blur(15px);
+    transition:0.5s;
+    animation:energyPulse 2s infinite;
+
+}
+
+
+
+/* جرقه های هسته انرژی */
+.sparks span {
+    position:absolute;
+    left:50%;    top:50%;
+    width:4px;    height:4px;
+    background:#00ffff;
+    border-radius:50%;
+    opacity:0;
+}
+
+
+.logo-container:hover .sparks span {
+    animation:    energySpark var(--speed) infinite;
+    animation-delay:var(--delay);
+}
+
+
+.sparks span:nth-child(1){--x:140px;--y:-120px;--speed:1.2s;--delay:.1s}.sparks span:nth-child(2){--x:-150px;--y:-80px;--speed:1.8s;--delay:.3s}.sparks span:nth-child(3){--x:120px;--y:130px;--speed:1.5s;--delay:.5s}.sparks span:nth-child(4){--x:-120px;--y:150px;--speed:2s;--delay:.2s}.sparks span:nth-child(5){--x:180px;--y:20px;--speed:1.3s;--delay:.7s}.sparks span:nth-child(6){--x:-180px;--y:-20px;--speed:1.7s;--delay:.4s}.sparks span:nth-child(7){--x:70px;--y:-170px;--speed:1.6s;--delay:.9s}.sparks span:nth-child(8){--x:-60px;--y:170px;--speed:1.9s;--delay:.6s}.sparks span:nth-child(9){--x:170px;--y:100px;--speed:1.4s;--delay:.8s}.sparks span:nth-child(10){--x:-170px;--y:-100px;--speed:2.1s;--delay:.5s}
+.sparks span:nth-child(11){--x:90px;--y:150px;--speed:1.5s;--delay:1s}.sparks span:nth-child(12){--x:-90px;--y:-150px;--speed:1.8s;--delay:.2s}.sparks span:nth-child(13){--x:200px;--y:-50px;--speed:1.3s;--delay:.7s}.sparks span:nth-child(14){--x:-200px;--y:50px;--speed:2s;--delay:.9s}.sparks span:nth-child(15){--x:40px;--y:-190px;--speed:1.6s;--delay:.3s}.sparks span:nth-child(16){--x:-40px;--y:190px;--speed:1.9s;--delay:.6s}.sparks span:nth-child(17){--x:150px;--y:70px;--speed:1.4s;--delay:.4s}.sparks span:nth-child(18){--x:-150px;--y:-70px;--speed:2.2s;--delay:.8s}.sparks span:nth-child(19){--x:110px;--y:-140px;--speed:1.7s;--delay:.1s}.sparks span:nth-child(20){--x:-110px;--y:140px;--speed:1.5s;--delay:.9s}
+
+
+@keyframes energySpark {
+0% {    transform:translate(0,0) scale(1);    opacity:1;}
+70% {    opacity:1;}
+100% {
+    transform:    translate(var(--x),var(--y))    scale(.2);
+    opacity:0;
+}
 }
